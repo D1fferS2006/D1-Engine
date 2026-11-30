@@ -1,0 +1,8 @@
+build/
+compile_commands.json
+.cache/
+*.o
+*.a
+
+# 20_game writes its settings and saves beside wherever it was launched from.
+20_game_data/
